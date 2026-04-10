@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue 3 學習範例目錄</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            height: 100vh;
+            background-color: #f0f2f5;
+            overflow: hidden;
+        }
+        .sidebar {
+            width: 300px;
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            box-shadow: 2px 0 8px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+        .sidebar h1 {
+            color: #42b883;
+            font-size: 24px;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+        .student-id {
+            color: #bdc3c7;
+            font-size: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #34495e;
+        }
+        ul { list-style-type: none; padding: 0; margin: 0; }
+        li { margin-bottom: 8px; }
+        a {
+            text-decoration: none;
+            color: #ecf0f1;
+            font-size: 15px;
+            display: block;
+            padding: 12px 15px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        a:hover, a:focus {
+            background-color: #42b883;
+            color: #ffffff;
+            transform: translateX(5px);
+        }
+        .content {
+            flex: 1;
+            background-color: #ffffff;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <h1>Vue 3 學習範例</h1>
+        <div class="student-id">學號：<span>[413730598]</span></div>
+        <ul>
+            <li><a href="ex1/index.html" target="contentFrame">ex1：我的第一個 Vue 頁面</a></li>
+            <li><a href="ex2/index.html" target="contentFrame">ex2：基本資料插值</a></li>
+            <li><a href="ex3/undex.html" target="contentFrame">ex3：計數器 (Methods)</a></li>
+            <li><a href="ex4/undex.html" target="contentFrame">ex4：表單雙向綁定</a></li>
+            <li><a href="ex5/index.html" target="contentFrame">ex5：條件渲染 (v-if)</a></li>
+            <li><a href="ex6/index.html" target="contentFrame">ex6：列表渲染 (v-for)</a></li>
+            <li><a href="ex7/index.html" target="contentFrame">ex7：計算屬性 (Computed)</a></li>
+            <li><a href="ex8/index.html" target="contentFrame">ex8：動態樣式切換</a></li>
+            <li><a href="ex9/index.html" target="contentFrame">ex9：📝 待辦事項清單</a></li>
+        </ul>
+    </aside>
+    <main class="content">
+        <iframe name="contentFrame" src="ex1/index.html" title="範例顯示區"></iframe>
+    </main>
+</body>
+</html>
